@@ -1,2 +1,3 @@
 # ma719-project
-# Question: how much does the weight of female penguins change in between islands, and does it change more than those of males?
+## Question
+How does the average body mass of female penguins vary across islands, and is this variation greater than that of male penguins? 
